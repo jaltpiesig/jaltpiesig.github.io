@@ -27,6 +27,42 @@ permalink: /
     border-image: linear-gradient(to right, var(--pie-heading-dark), var(--pie-purple-pink)) 1;
   }
 
+  .sloped-box-top .hero-brand-graphic {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-end;
+    border-left: 1px solid rgba(255, 255, 255, 0.15);
+    padding-left: 20px;
+  }
+
+  .sloped-box-top .hero-banner-logo {
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    object-fit: contain;
+    display: block;
+  }
+
+  @media (max-width: 768px) {
+    .sloped-box-top .hero-brand-graphic {
+      align-items: flex-start;
+      justify-content: flex-start;
+      border-left: none;
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+      padding-left: 0;
+      padding-top: 15px;
+      width: 100%;
+    }
+
+    .sloped-box-top .hero-banner-logo {
+      width: auto;
+      height: auto;
+      max-width: 140px;
+      max-height: 80px;
+      object-fit: contain;
+    }
+  }
+
   /* Dark box styling for the news section */
   .sloped-box-news {
     position: relative;
