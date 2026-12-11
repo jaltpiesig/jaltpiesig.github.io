@@ -27,6 +27,43 @@ permalink: /officers/
     border-image: linear-gradient(to right, var(--pie-heading-dark), var(--pie-purple-pink)) 1;
   }
 
+.sloped-box-top .hero-brand-graphic {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-end;
+    border-left: 1px solid rgba(255, 255, 255, 0.15);
+    padding-left: 20px;
+    flex: 0 0 auto;
+  }
+
+  .sloped-box-top .hero-banner-logo {
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    object-fit: contain;
+    display: block;
+  }
+
+  @media (max-width: 768px) {
+    .sloped-box-top .hero-brand-graphic {
+      align-items: flex-start;
+      justify-content: flex-start;
+      border-left: none;
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+      padding-left: 0;
+      padding-top: 15px;
+      width: 100%;
+    }
+
+    .sloped-box-top .hero-banner-logo {
+      width: auto;
+      height: auto;
+      max-width: 140px;
+      max-height: 80px;
+      object-fit: contain;
+    }
+  }
+
   .officer-avatar-main {
     width: 100px;
     height: 100px;
@@ -114,11 +151,8 @@ permalink: /officers/
     </div>
 
     <!-- Right Brand Graphic -->
-    <div class="hero-brand-graphic" style="text-align: right; flex: 0 0 auto;">
-      <h1 style="font-size: 2.2rem; margin: 0; font-weight: bold;">
-        <span style="color: var(--pie-heading-dark);">PIE</span> <span style="color: var(--pie-purple-pink);">sig</span>
-      </h1>
-      <p style="color: #b0b5c0; font-size: 0.75rem; letter-spacing: 1px; margin-top: 4px; margin-bottom: 0;">PERFORMANCE IN EDUCATION</p>
+    <div class="hero-brand-graphic">
+      <img src="{{ '/assets/images/logo.png' | relative_url }}" alt="PIE SIG Logo" class="hero-banner-logo">
     </div>
   </div>
 </div>
