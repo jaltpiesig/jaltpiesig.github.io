@@ -103,12 +103,9 @@ permalink: /
     </div>
 
     <!-- Right Brand Graphic -->
-    <div class="hero-brand-graphic" style="text-align: right; flex: 0 0 auto;">
-      <h1 style="font-size: 2.2rem; margin: 0; font-weight: bold;">
-        <span style="color: var(--pie-heading-dark);">PIE</span> <span style="color: var(--pie-purple-pink);">sig</span>
-      </h1>
-      <p style="color: #b0b5c0; font-size: 0.75rem; letter-spacing: 1px; margin-top: 4px; margin-bottom: 0;">PERFORMANCE IN EDUCATION</p>
-    </div>
+<div class="hero-brand-graphic">
+  <img src="{{ '/assets/images/logo.png' | relative_url }}" alt="PIE SIG Logo" class="hero-banner-logo">
+</div>
   </div>
 </div>
 
