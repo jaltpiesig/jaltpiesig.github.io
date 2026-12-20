@@ -180,7 +180,7 @@ permalink: /officers/
 
   <!-- Ariel Tabak (Program Chair) -->
   <div class="officer-card-wrapper">
-    <img src="{{ site.baseurl }}/assets/images/ArielTabak.jpg" onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 24 24\' fill=\'%238a48b8\'><path d=\'M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z\'/></svg>'; this.style.backgroundColor='#e3daf5';" alt="Ariel Tabak" class="officer-avatar-main">
+    <img src="{{ site.baseurl }}/assets/images/officers/tabak.jpg" onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 24 24\' fill=\'%238a48b8\'><path d=\'M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z\'/></svg>'; this.style.backgroundColor='#e3daf5';" alt="Ariel Tabak" class="officer-avatar-main">
     <div class="officer-card-content">
       <h2 style="color: var(--pie-heading-dark); font-size: 1.25rem; font-weight: bold; margin-bottom: 2px; margin-top: 0;">ARIEL TABAK</h2>
       <h3 style="color: var(--primary-navy, #1C2B36); font-size: 0.95rem; font-weight: bold; margin-bottom: 0; margin-top: 0;">Program Chair</h3>
